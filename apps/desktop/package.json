@@ -9,6 +9,6 @@
   },
   "devDependencies": {
     "@openbot/tsconfig": "workspace:*",
-    "electron": "44.9.0"
+    "electron": "44.9.1"
   }
 }
